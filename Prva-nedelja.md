@@ -5,4 +5,4 @@
 * Dodavanje karaktera
 * Dodavanje ostatka scene
 ## Izgled projekta:
-![](Screenshots/Screenshot1.png)
+![](https://github.com/MATF-RG19/RG118-street-crosser/blob/master/Screenshots/Screenshot1.png)
