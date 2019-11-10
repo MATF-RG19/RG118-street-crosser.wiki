@@ -5,4 +5,4 @@
 * Dodavanje karaktera
 * Dodavanje ostatka scene
 ## Izgled projekta:
-
+![](Screenshots/Screenshot1.png)
