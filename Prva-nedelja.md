@@ -1,4 +1,4 @@
-## # Uradjeno:
+## Uradjeno:
 * Podesena kamera
 * Postavljena inicijalna scena
 ## Plan za sledecu nedelju:
