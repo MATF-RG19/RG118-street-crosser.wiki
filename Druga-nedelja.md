@@ -3,6 +3,8 @@
 * Napravljeno nasumicno generisanje scene
 * Dodat karakter
 * Dodati parametri za kretanje 
+* Resetovanje igrice pritiskom na slovo r 
+  pri cemu se dobija potpuno nov raspored prepreka
 ## Plan za sledecu nedelju:
 * Dodavanje dodatnih objekata na sceni
 * Dorada kretanja karaktera i kamere
